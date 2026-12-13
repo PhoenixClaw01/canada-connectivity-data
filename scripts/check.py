@@ -33,6 +33,13 @@ for o in bs:
     if not date.match(o.get("checked", "")): errors.append("bad date " + o["id"])
     if re.search(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", json.dumps(o)): errors.append("email in " + o["id"])
 
+pr = json.load(open(os.path.join(ROOT, "business-support", "programs.json"), encoding="utf-8"))
+if len(pr) < 10: errors.append("too few programs")
+for p in pr:
+    if p.get("status") not in ("open", "closed", "rolling", "unknown"): errors.append("bad status " + p["id"])
+    if not str(p.get("official_url", "")).startswith("https://"): errors.append("no official url " + p["id"])
+    if not date.match(p.get("checked", "")): errors.append("bad date " + p["id"])
+
 banned = re.compile(r"(keddy|\bbrad\b|sk_live|sk_test|whsec_|eyJhbGciOi|SUPABASE|SERVICE_ROLE|BEGIN [A-Z ]*PRIVATE KEY|api[_-]?key\s*[:=]|password\s*[:=]|Authorization: Bearer)", re.I)
 for base, _, names in os.walk(ROOT):
     if ".git" in base.split(os.sep): continue
