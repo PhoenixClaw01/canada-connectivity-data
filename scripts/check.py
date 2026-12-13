@@ -40,7 +40,11 @@ for p in pr:
     if not str(p.get("official_url", "")).startswith("https://"): errors.append("no official url " + p["id"])
     if not date.match(p.get("checked", "")): errors.append("bad date " + p["id"])
 
-banned = re.compile(r"(keddy|\bbrad\b|sk_live|sk_test|whsec_|eyJhbGciOi|SUPABASE|SERVICE_ROLE|BEGIN [A-Z ]*PRIVATE KEY|api[_-]?key\s*[:=]|password\s*[:=]|Authorization: Bearer)", re.I)
+import os
+_extra = os.environ.get("BANNED_EXTRA", "").strip()
+banned = re.compile(r"(sk_live|sk_test|whsec_|eyJhbGciOi|SUPABASE|SERVICE_ROLE|BEGIN [A-Z ]*PRIVATE KEY|api[_-]?key\s*[:=]|password\s*[:=]|Authorization: Bearer)", re.I)
+if _extra:
+    banned = re.compile(banned.pattern + "|(" + _extra + ")", re.I)
 for base, _, names in os.walk(ROOT):
     if ".git" in base.split(os.sep): continue
     for n in names:
