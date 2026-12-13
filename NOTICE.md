@@ -11,6 +11,7 @@ The compiled facts come from public sources. Check each source's own terms:
 | Snow and weather normals (1981-2010) | Environment and Climate Change Canada, Canadian Climate Normals, https://climate.weather.gc.ca/climate_normals/index_e.html | Open Government Licence - Canada |
 | Population, coordinates, identifiers | Wikidata, https://www.wikidata.org | CC0 |
 | Provincial rebate status | Each province's official page, linked on each row | Facts only; links point to the official pages |
+| Business support organizations | Each organization's own public website, linked on every row (read 2026-12-13) | Facts only; no organization text beyond short descriptions is republished, and each row links to the source |
 | Route and town article links | Wikipedia, https://en.wikipedia.org | Links only. No Wikipedia text is copied into this dataset |
 
 Contains information licensed under the Open Government Licence - Canada.

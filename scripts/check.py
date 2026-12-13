@@ -26,7 +26,14 @@ keys = {t["key"] for t in towns}
 for c in conn:
     if c["key"] not in keys: errors.append("orphan " + c["key"])
 
-banned = re.compile(r"(sk_live|sk_test|whsec_|eyJhbGciOi|SUPABASE|SERVICE_ROLE|BEGIN [A-Z ]*PRIVATE KEY|api[_-]?key\s*[:=]|password\s*[:=]|Authorization: Bearer)", re.I)
+bs = json.load(open(os.path.join(ROOT, "business-support", "organizations.json"), encoding="utf-8"))
+if len(bs) < 100: errors.append("too few business support organizations")
+for o in bs:
+    if not str(o.get("source_url", "")).startswith("http"): errors.append("no source " + o["id"])
+    if not date.match(o.get("checked", "")): errors.append("bad date " + o["id"])
+    if re.search(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", json.dumps(o)): errors.append("email in " + o["id"])
+
+banned = re.compile(r"(keddy|\bbrad\b|sk_live|sk_test|whsec_|eyJhbGciOi|SUPABASE|SERVICE_ROLE|BEGIN [A-Z ]*PRIVATE KEY|api[_-]?key\s*[:=]|password\s*[:=]|Authorization: Bearer)", re.I)
 for base, _, names in os.walk(ROOT):
     if ".git" in base.split(os.sep): continue
     for n in names:

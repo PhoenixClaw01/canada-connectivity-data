@@ -1,0 +1,18 @@
+code,name,kind,organizations,page,markdown
+NS,Nova Scotia,province,16,https://phoenix-collective.app/canada/business-support/nova-scotia,https://phoenix-collective.app/canada/business-support/nova-scotia.md
+NB,New Brunswick,province,7,https://phoenix-collective.app/canada/business-support/new-brunswick,https://phoenix-collective.app/canada/business-support/new-brunswick.md
+PE,Prince Edward Island,province,4,https://phoenix-collective.app/canada/business-support/prince-edward-island,https://phoenix-collective.app/canada/business-support/prince-edward-island.md
+NL,Newfoundland and Labrador,province,5,https://phoenix-collective.app/canada/business-support/newfoundland-and-labrador,https://phoenix-collective.app/canada/business-support/newfoundland-and-labrador.md
+Atlantic,Atlantic Canada,multi,3,https://phoenix-collective.app/canada/business-support/atlantic-canada,https://phoenix-collective.app/canada/business-support/atlantic-canada.md
+QC,Quebec,province,9,https://phoenix-collective.app/canada/business-support/quebec,https://phoenix-collective.app/canada/business-support/quebec.md
+ON,Ontario,province,15,https://phoenix-collective.app/canada/business-support/ontario,https://phoenix-collective.app/canada/business-support/ontario.md
+MB,Manitoba,province,9,https://phoenix-collective.app/canada/business-support/manitoba,https://phoenix-collective.app/canada/business-support/manitoba.md
+SK,Saskatchewan,province,8,https://phoenix-collective.app/canada/business-support/saskatchewan,https://phoenix-collective.app/canada/business-support/saskatchewan.md
+Prairies,The Prairies,multi,1,https://phoenix-collective.app/canada/business-support/prairies,https://phoenix-collective.app/canada/business-support/prairies.md
+AB,Alberta,province,11,https://phoenix-collective.app/canada/business-support/alberta,https://phoenix-collective.app/canada/business-support/alberta.md
+BC,British Columbia,province,15,https://phoenix-collective.app/canada/business-support/british-columbia,https://phoenix-collective.app/canada/business-support/british-columbia.md
+YT,Yukon,territory,3,https://phoenix-collective.app/canada/business-support/yukon,https://phoenix-collective.app/canada/business-support/yukon.md
+NT,Northwest Territories,territory,2,https://phoenix-collective.app/canada/business-support/northwest-territories,https://phoenix-collective.app/canada/business-support/northwest-territories.md
+NU,Nunavut,territory,3,https://phoenix-collective.app/canada/business-support/nunavut,https://phoenix-collective.app/canada/business-support/nunavut.md
+North,Northern Canada,multi,1,https://phoenix-collective.app/canada/business-support/northern-canada,https://phoenix-collective.app/canada/business-support/northern-canada.md
+National,National,national,8,https://phoenix-collective.app/canada/business-support/national,https://phoenix-collective.app/canada/business-support/national.md

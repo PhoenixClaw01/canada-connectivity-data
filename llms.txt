@@ -9,6 +9,7 @@ Each row has a source URL and a checked date. The ISED map is a planning map, no
 - [Town connectivity (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/data/town-connectivity.json): providers by type, 50/10 household share bucket, funded projects, libraries, nearest larger town, climate normals
 - [Satellite rebates (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/data/satellite-rebates.json): status per province or territory with the official page
 - [Roam routes (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/data/roam-routes.json)
+- [Business support organizations (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/business-support/organizations.json): 120 organizations with website, source and checked date
 - [CSV versions](https://github.com/PhoenixClaw01/canada-connectivity-data/tree/main/data)
 
 ## Docs
@@ -16,6 +17,7 @@ Each row has a source URL and a checked date. The ISED map is a planning map, no
 - [Schema](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/schema.md)
 - [Methodology and sources](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/methodology.md)
 - [Satellite rebates table](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/satellite-rebates.md)
+- [Business support directory](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/business-support.md)
 - [Town index](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/towns-index.md)
 
 ## Related

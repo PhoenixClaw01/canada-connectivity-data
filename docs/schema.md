@@ -15,3 +15,9 @@ province, code, status (open, ended, paused, none_found, unverified), label, fro
 slug, name, province, wikipedia, page, markdown, checked
 
 JSON files use the same fields (with providers and libraries as structured lists).
+
+## business-support/organizations
+id, name, region (code), region_name, category, category_label, website, description, member_directory, membership_cost, resources, events, procurement, note (each a plain fact from the organization's own site, blank when the site check found nothing to report), needs and sectors (keyword tags taken from the organization's own published text, not a ruling on eligibility; needs are funding, mentoring, digital adoption, employment, indigenous business, rural), source_url (the organization's website), checked (date read), page and markdown (Phoenix Collective pages)
+
+## business-support/regions
+code, name, kind (province, territory, multi, national), organizations, page, markdown
