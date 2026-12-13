@@ -1,0 +1,14 @@
+province,code,status,label,from,until,amount,window_note,source_url,page,checked
+Alberta,AB,open,"Open until March 31, 2027",2026-08-11,2027-03-31,"Up to $1,000 for LEO satellite internet hardware, installation, and applicable taxes. Hardware must be purchased, not rented.","Purchases made between August 11, 2026 and March 31, 2027. Monthly internet service and monthly hardware rental fees are not eligible.",https://www.alberta.ca/alberta-satellite-rebate-program,https://phoenix-collective.app/internet/alberta/starlink-setup-rebate,2026-11-19
+British Columbia,BC,none_found,None found as of Oct 2026,,,,,,,2026-10-19
+Manitoba,MB,none_found,None found as of Oct 2026,,,,,,,2026-10-19
+New Brunswick,NB,none_found,None found as of Oct 2026,,,,,,,2026-10-19
+Newfoundland and Labrador,NL,none_found,None found as of Oct 2026,,,,,,,2026-10-19
+Nova Scotia,NS,open,Open,,,"Up to $1,000 for one-time setup costs: hardware, taxes, shipping, and installation. Monthly subscription fees are not covered.",,https://internet.buildns.ca/satellite/,https://phoenix-collective.app/internet/nova-scotia/starlink-setup-rebate,2026-10-19
+Ontario,ON,ended,Starlink partnership ended (ONSAT),,,,In March 2025 the province announced it is no longer partnering with Starlink to deliver the Ontario Satellite Internet (ONSAT) program.,https://www.infrastructureontario.ca/en/what-we-do/projectssearch/satellite-program/,,2026-10-19
+Prince Edward Island,PE,unverified,"Status unclear, check with the province",,,,We could not confirm the current status of the PEI Broadband Fund for Residents on an official page; check princeedwardisland.ca or call Access PEI.,,,2026-11-19
+Quebec,QC,ended,"Ended March 31, 2026",,2026-03-31,,"The Programme satellitaire subventionné (Starlink) ended March 31, 2026.",https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/internet-haute-vitesse-etat-situation,,2026-10-19
+Saskatchewan,SK,none_found,None found as of Oct 2026,,,,,,,2026-10-19
+Northwest Territories,NT,none_found,None found as of Oct 2026,,,,,,,2026-10-19
+Nunavut,NU,none_found,None found as of Oct 2026,,,,,,,2026-10-19
+Yukon,YT,none_found,None found as of Oct 2026,,,,,,,2026-10-19

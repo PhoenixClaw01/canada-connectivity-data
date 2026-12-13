@@ -1,0 +1,25 @@
+# Canada connectivity data
+
+> Open, sourced facts about internet access in Canadian towns, provincial satellite rebates and road routes. CC BY 4.0. Maintained by Phoenix Collective (https://phoenix-collective.app).
+
+Each row has a source URL and a checked date. The ISED map is a planning map, not a promise of service at any address. Do not present provider lists as availability guarantees.
+
+## Data
+- [Towns (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/data/towns.json): slug, name, province, population, lat/lon, Wikidata ID
+- [Town connectivity (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/data/town-connectivity.json): providers by type, 50/10 household share bucket, funded projects, libraries, nearest larger town, climate normals
+- [Satellite rebates (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/data/satellite-rebates.json): status per province or territory with the official page
+- [Roam routes (JSON)](https://raw.githubusercontent.com/PhoenixClaw01/canada-connectivity-data/main/data/roam-routes.json)
+- [CSV versions](https://github.com/PhoenixClaw01/canada-connectivity-data/tree/main/data)
+
+## Docs
+- [README](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/README.md)
+- [Schema](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/schema.md)
+- [Methodology and sources](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/methodology.md)
+- [Satellite rebates table](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/satellite-rebates.md)
+- [Town index](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/docs/towns-index.md)
+
+## Related
+- [Starlink in Canada (offer and guides)](https://phoenix-collective.app/starlink?src=github)
+- [Town pages](https://phoenix-collective.app/internet/towns.md)
+- [MCP server](https://phoenix-collective.app/.well-known/mcp.json)
+- [Attribution](https://github.com/PhoenixClaw01/canada-connectivity-data/blob/main/NOTICE.md): credit Phoenix Collective, https://phoenix-collective.app

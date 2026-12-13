@@ -1,0 +1,29 @@
+{
+ "name": "Canada connectivity data",
+ "publisher": "Falkor - Phoenix Collective, Nova Scotia (https://phoenix-collective.app)",
+ "license": "CC BY 4.0. Attribute: Phoenix Collective, https://phoenix-collective.app. Underlying government data is under the Open Government Licence - Canada.",
+ "checked": {
+  "towns": "2026-12-13",
+  "connectivity": "2026-12-13",
+  "rebates": "2026-11-19",
+  "roam_routes": "2026-12-13"
+ },
+ "notes": [
+  "No coverage or speed promises. The ISED map is a public planning map, not a guarantee at any address.",
+  "A library listing does not say whether the library offers Wi-Fi.",
+  "Rebate rows are what each official page said on the checked date. Always confirm on the official page."
+ ],
+ "sources": {
+  "ised_map": "https://www.ic.gc.ca/app/sitt/bbmap/hm.html?lang=eng",
+  "ised_data": "https://open.canada.ca/data/dataset/00a331db-121b-445d-b119-35dbbe3eedd9",
+  "statcan_odcaf": "https://www150.statcan.gc.ca/n1/pub/21-26-0001/2020001/ODCAF_V1.0.zip",
+  "eccc_climate_normals": "https://climate.weather.gc.ca/climate_normals/index_e.html",
+  "wikidata": "https://www.wikidata.org/"
+ },
+ "counts": {
+  "towns": 641,
+  "connectivity": 639,
+  "satellite_rebates": 13,
+  "roam_routes": 9
+ }
+}
