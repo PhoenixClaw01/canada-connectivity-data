@@ -4,7 +4,7 @@ Open, sourced facts about internet access in Canadian towns and about the organi
 
 - **Licence:** data is CC BY 4.0. Please credit **[Phoenix Collective](https://phoenix-collective.app)** and link to https://phoenix-collective.app. See [NOTICE.md](NOTICE.md) for the government sources behind it.
 - **Formats:** JSON and CSV in [data/](data/), readable docs in [docs/](docs/), and [llms.txt](llms.txt) for AI tools.
-- **Updated:** a scheduled GitHub Action re-syncs weekly from https://phoenix-collective.app/data/canada-connectivity.json and https://phoenix-collective.app/data/canada-business-support.json.
+- **Updated:** a scheduled GitHub Action re-syncs weekly from https://phoenix-collective.app/data/canada-connectivity.json, https://phoenix-collective.app/data/canada-business-support.json and https://phoenix-collective.app/data/canada-business-programs.json.
 
 ## What is in it
 
@@ -16,6 +16,7 @@ Open, sourced facts about internet access in Canadian towns and about the organi
 | [data/roam-routes.csv](data/roam-routes.csv) / [.json](data/roam-routes.json) | Canadian scenic and highway routes with their Wikipedia article |
 | [data/metadata.json](data/metadata.json) | Counts, check dates, sources, licence |
 | [business-support/organizations.csv](business-support/organizations.csv) / [.json](business-support/organizations.json) | 120 Canadian organizations that support businesses, each with its own website as source and a checked date ([readme](business-support/README.md)) |
+| [business-support/programs.csv](business-support/programs.csv) / [.json](business-support/programs.json) | 16 Canadian funding and support programs for businesses, each with its status (open, closed, rolling, unknown) on the official page and a checked date ([readable list](docs/business-programs.md)) |
 
 ## Read this before you rely on it
 
@@ -37,6 +38,7 @@ python3 scripts/check.py       # sanity checks run in CI
 
 - Town pages (one per town, with the facts above in plain language): https://phoenix-collective.app/internet/towns.md
 - Canadian business support directory: https://phoenix-collective.app/canada/business-support
+- Canadian business program status: https://phoenix-collective.app/canada/business-support/programs
 - Canada rural internet and rebate guide: https://phoenix-collective.app/internet/canada
 - MCP server for AI agents (Model Context Protocol): https://phoenix-collective.app/api/mcp , discovery at https://phoenix-collective.app/.well-known/mcp.json
 - Business support lookup in MCP (business_support_lookup): https://phoenix-collective.app/api/mcp

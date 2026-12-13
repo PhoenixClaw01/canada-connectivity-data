@@ -1,0 +1,262 @@
+[
+ {
+  "id": "tdap",
+  "name": "Tourism Digital Assistance Program (TDAP)",
+  "agency": "Tourism Nova Scotia and Digital Nova Scotia",
+  "region": "NS",
+  "region_name": "Nova Scotia",
+  "kind": "Digital services (matched consultant)",
+  "status": "closed",
+  "eligibility": "Nova Scotia tourism businesses, experience providers and accommodation owners.",
+  "support": "A matched digital consultant for services valued up to C$5,000.",
+  "what_the_page_says": "Official page: applications for the spring and summer sessions are no longer being accepted; contact details are collected for the next sessions.",
+  "official_url": "https://digitalnovascotia.com/programs/tourism-digital-assistance-program/",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NS06"
+  ]
+ },
+ {
+  "id": "tdap-communities",
+  "name": "Tourism Digital Assistance Program: Communities",
+  "agency": "Tourism Nova Scotia and Digital Nova Scotia",
+  "region": "NS",
+  "region_name": "Nova Scotia",
+  "kind": "Digital services (matched consultant)",
+  "status": "closed",
+  "eligibility": "Eligible municipalities, chambers of commerce and community tourism organizations in operation for over a year.",
+  "support": "A matched digital consultant for services valued up to C$15,000.",
+  "what_the_page_says": "Official page: applications for 2026–27 are now closed.",
+  "official_url": "https://tourismns.ca/tourism-digital-assistance-program-communities",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NS06"
+  ]
+ },
+ {
+  "id": "ai-digital-adoption-program",
+  "name": "AI Digital Adoption Program (AI DAP)",
+  "agency": "Digital Nova Scotia",
+  "region": "NS",
+  "region_name": "Nova Scotia",
+  "kind": "Training and grant",
+  "status": "closed",
+  "eligibility": "Nova Scotia businesses with 5 or more employees and 2 or more years in operation.",
+  "support": "Training, then a grant covering up to 75% of costs, up to C$8,500 plus HST.",
+  "what_the_page_says": "Official page: applications are now closed.",
+  "official_url": "https://digitalnovascotia.com/programs/ai-digital-adoption-program-2",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NS06"
+  ]
+ },
+ {
+  "id": "productivity-innovation-voucher",
+  "name": "Productivity and Innovation Voucher Program (PIVP)",
+  "agency": "Invest Nova Scotia",
+  "region": "NS",
+  "region_name": "Nova Scotia",
+  "kind": "Voucher",
+  "status": "closed",
+  "eligibility": "Nova Scotia businesses with a defined applied innovation project, working with a Nova Scotia post-secondary institution.",
+  "support": "Tier 1 up to C$15,000 for a new project; Tier 2 up to C$25,000 to build on completed Tier 1 work.",
+  "what_the_page_says": "Official page: the program is now closed.",
+  "official_url": "https://investnovascotia.ca/incentives-programs-services/productivity-and-innovation-voucher-program",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NS01"
+  ]
+ },
+ {
+  "id": "acoa-business-development-program",
+  "name": "ACOA Business Development Program (BDP)",
+  "agency": "Atlantic Canada Opportunities Agency (ACOA)",
+  "region": "Atlantic",
+  "region_name": "Atlantic Canada",
+  "kind": "Repayable funding and contributions",
+  "status": "rolling",
+  "eligibility": "Atlantic Canadian businesses starting up or growing, and non-profit organizations that support Atlantic Canadian businesses.",
+  "support": "Interest-free, unsecured repayable funding for up to 50% of capital needs; interest-free contributions for up to 75% of the costs of some growth activities.",
+  "what_the_page_says": "Official page gives no application window: contact your nearest ACOA office, then complete and submit the application for financial assistance.",
+  "official_url": "https://www.canada.ca/en/atlantic-canada-opportunities/services/business-development-program.html",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NAT01"
+  ]
+ },
+ {
+  "id": "acoa-regional-ai-initiative",
+  "name": "ACOA Regional Artificial Intelligence Initiative (RAII)",
+  "agency": "Atlantic Canada Opportunities Agency (ACOA)",
+  "region": "Atlantic",
+  "region_name": "Atlantic Canada",
+  "kind": "Repayable contribution",
+  "status": "unknown",
+  "eligibility": "Atlantic Canadian small and medium-sized businesses meeting Regional Economic Growth through Innovation eligibility; the requested contribution must be at least C$1 million.",
+  "support": "Repayable contribution for AI projects with measurable business outcomes.",
+  "what_the_page_says": "Official page says ACOA is accepting expressions of interest through an Atlantic-wide call for proposals. It shows no closing date, so the current status is not confirmed.",
+  "official_url": "https://www.canada.ca/en/atlantic-canada-opportunities/services/regional-artificial-intelligence-initiative.html",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NAT01"
+  ]
+ },
+ {
+  "id": "canexport-smes",
+  "name": "CanExport SMEs",
+  "agency": "Trade Commissioner Service (Global Affairs Canada)",
+  "region": "National",
+  "region_name": "National",
+  "kind": "Grant (cost share)",
+  "status": "closed",
+  "eligibility": "Canadian small and medium-sized enterprises expanding into new international markets.",
+  "support": "Up to C$50,000 for international business development activities.",
+  "what_the_page_says": "Official page: the program is currently closed; all 2026–27 applications have been processed and future intakes will be posted there.",
+  "official_url": "https://www.tradecommissioner.gc.ca/en/our-solutions/funding-financing-international-business/canexport-smes.html",
+  "checked": "2026-12-13",
+  "directory_organization_ids": []
+ },
+ {
+  "id": "nrc-irap",
+  "name": "NRC Industrial Research Assistance Program (IRAP)",
+  "agency": "National Research Council of Canada",
+  "region": "National",
+  "region_name": "National",
+  "kind": "Advisory and funding for technology innovation",
+  "status": "unknown",
+  "eligibility": "Not confirmed on the check date. See the official page.",
+  "support": null,
+  "what_the_page_says": "The official page could not be read on the check date, so nothing is stated about its current status.",
+  "official_url": "https://nrc.canada.ca/en/support-technology-innovation/financial-support-technology-innovation-through-nrc-irap",
+  "checked": "2026-12-13",
+  "directory_organization_ids": []
+ },
+ {
+  "id": "cbdc-general-business-loan",
+  "name": "CBDC General Business Loan",
+  "agency": "Community Business Development Corporations (CBDCs), Atlantic Canada",
+  "region": "Atlantic",
+  "region_name": "Atlantic Canada",
+  "kind": "Loan",
+  "status": "rolling",
+  "eligibility": "Businesses buying, starting or expanding in rural Atlantic Canada, or needing working capital; services vary by region.",
+  "support": "Repayable loans up to C$150,000, and more in some circumstances.",
+  "what_the_page_says": "Official page lists no application window: contact your CBDC.",
+  "official_url": "https://cbdc.ca/loan-programs/general-business-loan/",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NS12"
+  ]
+ },
+ {
+  "id": "canada-small-business-financing-program",
+  "name": "Canada Small Business Financing Program (CSBFP)",
+  "agency": "Innovation, Science and Economic Development Canada",
+  "region": "National",
+  "region_name": "National",
+  "kind": "Government-backed loan",
+  "status": "rolling",
+  "eligibility": "Businesses and start-ups operating in Canada with gross annual revenues of C$10 million or less; farming businesses are not eligible.",
+  "support": "Term loans and lines of credit from financial institutions under the program.",
+  "what_the_page_says": "Official page: present your business plan directly to any bank, credit union or caisse populaire; the financial institution decides.",
+  "official_url": "https://ised-isde.canada.ca/site/canada-small-business-financing-program/en/canada-small-business-financing-program/find-loan-your-small-business",
+  "checked": "2026-12-13",
+  "directory_organization_ids": []
+ },
+ {
+  "id": "canada-summer-jobs-2027",
+  "name": "Canada Summer Jobs 2027",
+  "agency": "Employment and Social Development Canada",
+  "region": "National",
+  "region_name": "National",
+  "kind": "Employer funding",
+  "status": "closed",
+  "eligibility": "Employers applying through the Grants and Contributions Online Services portal.",
+  "support": "Funding for summer jobs for young people.",
+  "what_the_page_says": "Official announcement: the 2027 application period ran until December 3, 2026.",
+  "official_url": "https://www.canada.ca/en/employment-social-development/news/2026/10/canada-summer-jobs-2027-application-period-for-employers-open-now-until-december-3-2026.html",
+  "checked": "2026-12-13",
+  "directory_organization_ids": []
+ },
+ {
+  "id": "futurpreneur-startup-loan",
+  "name": "Futurpreneur startup programs",
+  "agency": "Futurpreneur",
+  "region": "National",
+  "region_name": "National",
+  "kind": "Startup financing and mentoring",
+  "status": "unknown",
+  "eligibility": "Aspiring entrepreneurs aged 18 to 39 who are Canadian citizens or permanent residents living in Canada, with a viable business plan and cash flow by the end of the application process.",
+  "support": null,
+  "what_the_page_says": "The official eligibility page names no intake window, so the current status is not confirmed.",
+  "official_url": "https://futurpreneur.ca/en/eligibility/",
+  "checked": "2026-12-13",
+  "directory_organization_ids": []
+ },
+ {
+  "id": "pei-ignition-fund",
+  "name": "Ignition Fund (Prince Edward Island)",
+  "agency": "Innovation PEI",
+  "region": "PE",
+  "region_name": "Prince Edward Island",
+  "kind": "Seed capital (competitive)",
+  "status": "closed",
+  "eligibility": "Entrepreneurs seeking startup capital for a new innovative business or product, committed to establishing and operating on PEI.",
+  "support": "Seed capital for start-up or product development costs.",
+  "what_the_page_says": "Official page: the Fall 2026 call ran from September 23 to October 26, 2026. No later call is listed.",
+  "official_url": "https://www.princeedwardisland.ca/en/information/innovation-pei/ignition-fund",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "PE01"
+  ]
+ },
+ {
+  "id": "alberta-innovates-micro-voucher",
+  "name": "Alberta Innovates Micro Voucher Program",
+  "agency": "Alberta Innovates",
+  "region": "AB",
+  "region_name": "Alberta",
+  "kind": "Voucher",
+  "status": "closed",
+  "eligibility": "Alberta tech companies designing or developing innovative technology solutions.",
+  "support": "Up to C$10,000 in non-dilutive funding.",
+  "what_the_page_says": "Official page: the program is closed and replaced by the Venture Development Grant.",
+  "official_url": "https://albertainnovates.ca/funding/micro-voucher-program/",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "AB02"
+  ]
+ },
+ {
+  "id": "ulnooweg-business-loans",
+  "name": "Ulnooweg business loans",
+  "agency": "Ulnooweg Development Group",
+  "region": "Atlantic",
+  "region_name": "Atlantic Canada",
+  "kind": "Loan",
+  "status": "rolling",
+  "eligibility": "Atlantic Indigenous entrepreneurs starting or expanding a business.",
+  "support": "Loan programs including micro loans up to C$5,000, with other tiers listed up to C$25,000 on the page.",
+  "what_the_page_says": "Official page describes an inquiry form and application steps, with no application window.",
+  "official_url": "https://ulnoowegdevelopmentgroup.ca/entrepreneurship/business-funding/",
+  "checked": "2026-12-13",
+  "directory_organization_ids": [
+   "NS10"
+  ]
+ },
+ {
+  "id": "sred-tax-incentive",
+  "name": "SR&ED tax incentive",
+  "agency": "Canada Revenue Agency",
+  "region": "National",
+  "region_name": "National",
+  "kind": "Tax incentive",
+  "status": "rolling",
+  "eligibility": "Businesses carrying out eligible scientific research and experimental development in Canada.",
+  "support": "Two tax incentives claimed with the income tax return.",
+  "what_the_page_says": "Official page: you submit an SR&ED claim with your income tax return; optional pre-claim approval is available.",
+  "official_url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html",
+  "checked": "2026-12-13",
+  "directory_organization_ids": []
+ }
+]

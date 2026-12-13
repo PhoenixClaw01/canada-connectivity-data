@@ -21,3 +21,6 @@ id, name, region (code), region_name, category, category_label, website, descrip
 
 ## business-support/regions
 code, name, kind (province, territory, multi, national), organizations, page, markdown
+
+## business-support/programs
+id, name, agency, region (code), region_name, kind, status (open, closed, rolling, unknown), eligibility, support, what_the_page_says, official_url, checked, directory_organization_ids

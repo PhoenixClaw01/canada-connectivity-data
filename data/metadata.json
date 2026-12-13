@@ -26,6 +26,17 @@
   "satellite_rebates": 13,
   "roam_routes": 9
  },
+ "business_programs": {
+  "source": "https://phoenix-collective.app/data/canada-business-programs.json",
+  "license": "CC BY 4.0. Credit: Phoenix Collective, https://phoenix-collective.app",
+  "programs": 16,
+  "by_status": {
+   "closed": 8,
+   "rolling": 5,
+   "unknown": 3
+  },
+  "checked": "2026-12-13"
+ },
  "business_support": {
   "source": "https://phoenix-collective.app/data/canada-business-support.json",
   "license": "CC BY 4.0. Credit: Phoenix Collective, https://phoenix-collective.app",

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Sync the dataset from the Phoenix Collective site and rebuild CSVs and generated docs.
 
-Usage: python3 scripts/sync.py [connectivity.json [business-support.json]]
+Usage: python3 scripts/sync.py [connectivity.json [business-support.json [programs.json]]]
 Standard library only. Source: https://phoenix-collective.app/data/canada-connectivity.json
 """
 import csv, json, os, sys, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sync_business_support
+import sync_programs
 
 SOURCE = "https://phoenix-collective.app/data/canada-connectivity.json"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -110,9 +111,12 @@ def main():
             f.write("- **%s** (%s): [Wikipedia](%s), [guide](%s)\n" % (r["name"], r["province"], r["wikipedia"], r["markdown"]))
     bs_data = json.load(open(sys.argv[2], encoding="utf-8")) if len(sys.argv) > 2 else sync_business_support.fetch()
     bs = sync_business_support.sync(bs_data, ROOT)
+    pr_data = json.load(open(sys.argv[3], encoding="utf-8")) if len(sys.argv) > 3 else sync_programs.fetch()
+    pr = sync_programs.sync(pr_data, ROOT)
+    meta["business_programs"] = {"source": sync_programs.SOURCE, "license": pr_data.get("license"), **pr}
     meta["business_support"] = {"source": sync_business_support.SOURCE, "license": bs_data.get("license"), **bs}
     write_json("metadata.json", meta)
-    print("synced", meta["counts"], "checked", d["checked"], "business support", bs)
+    print("synced", meta["counts"], "checked", d["checked"], "business support", bs, "programs", pr)
 
 
 main()
